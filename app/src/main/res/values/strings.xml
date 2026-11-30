@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budilnik</string>
+
+    <!-- Tabs / titles -->
+    <string name="alarms">Budilnik</string>
+    <string name="alarm">Budilnik</string>
+    <string name="clock">Soat</string>
+    <string name="timer">Taymer</string>
+    <string name="stopwatch">Sekundomer</string>
+    <string name="settings">Sozlamalar</string>
+
+    <!-- Alarm list -->
+    <string name="no_alarms_subtitle">Birinchi budilnikni qoʻshing</string>
+    <string name="all_alarms_off">Barcha budilniklar oʻchirilgan</string>
+    <string name="next_alarm_in">Keyingisi %1$s keyin</string>
+    <string name="rings_in">%1$s keyin jiringlaydi</string>
+    <string name="rings_on">%1$s, %2$s keyin jiringlaydi</string>
+    <string name="no_alarms_title">Budilnik yoʻq</string>
+    <string name="no_alarms_text">Yangi budilnik qoʻshish uchun + tugmasini bosing yoki yuqoridagi tez budilnikdan foydalaning</string>
+    <string name="quick_alarm">Tez budilnik</string>
+    <string name="quick_minutes">%1$d daq</string>
+    <string name="quick_hour">1 soat</string>
+    <string name="alarm_deleted">Budilnik oʻchirildi</string>
+    <string name="undo">Qaytarish</string>
+    <string name="delete">Oʻchirish</string>
+    <string name="delete_alarm">Budilnikni oʻchirish</string>
+    <string name="snoozed_until">Kechiktirilgan · %1$s</string>
+
+    <!-- Durations (with grammatical suffix for "… keyin") -->
+    <string name="in_less_than_minute">bir daqiqadan</string>
+    <string name="in_d_h">%1$d kun %2$d soatdan</string>
+    <string name="in_h_m">%1$d soat %2$d daqiqadan</string>
+    <string name="in_h">%1$d soatdan</string>
+    <string name="in_m">%1$d daqiqadan</string>
+    <string name="today">Bugun</string>
+    <string name="tomorrow">Ertaga</string>
+    <string name="yesterday">Kecha</string>
+    <string name="offset_h">%1$s%2$d soat</string>
+    <string name="offset_h_m">%1$s%2$d soat %3$d daq</string>
+
+    <!-- Repeat -->
+    <string name="repeat">Takrorlash</string>
+    <string name="repeat_once">Bir marta</string>
+    <string name="repeat_every_day">Har kuni</string>
+    <string name="repeat_weekdays">Ish kunlari</string>
+    <string name="repeat_weekend">Dam olish kunlari</string>
+
+    <!-- Editor -->
+    <string name="new_alarm">Yangi budilnik</string>
+    <string name="edit_alarm">Tahrirlash</string>
+    <string name="save">Saqlash</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="back">Orqaga</string>
+    <string name="label_hint">Nomi (ixtiyoriy)</string>
+    <string name="sound">Ovoz</string>
+    <string name="default_sound">Standart ovoz</string>
+    <string name="system_sounds">Tizim ovozlari</string>
+    <string name="pick_file">Fayldan tanlash</string>
+    <string name="custom_sound">Tanlangan ovoz</string>
+    <string name="vibration">Tebranish</string>
+    <string name="crescendo">Asta-sekin kuchayish</string>
+    <string name="crescendo_desc">Ovoz 1 daqiqa davomida kuchayib boradi</string>
+    <string name="snooze">Kechiktirish</string>
+    <string name="off">Oʻchiq</string>
+    <string name="minutes_short">%1$d daq</string>
+    <string name="hours_short">%1$d soat</string>
+    <string name="mission">Vazifa</string>
+    <string name="mission_desc">Budilnikni toʻxtatish uchun vazifani bajarish kerak boʻladi</string>
+    <string name="mission_none">Yoʻq</string>
+    <string name="mission_math">Matematika</string>
+    <string name="mission_shake">Silkitish</string>
+
+    <!-- Ring screen -->
+    <string name="stop">Toʻxtatish</string>
+    <string name="slide_to_stop">Toʻxtatish uchun suring</string>
+    <string name="slide_to_mission">Vazifani boshlash uchun suring</string>
+    <string name="snooze_minutes">%1$d daqiqa kechiktirish</string>
+    <string name="shake_hint">Telefonni silkiting</string>
+    <string name="timer_finished">Taymer tugadi</string>
+
+    <!-- Notifications -->
+    <string name="ch_alarm">Jiringlash</string>
+    <string name="ch_alarm_desc">Jiringlayotgan budilnik va taymer</string>
+    <string name="ch_timer">Taymer</string>
+    <string name="ch_status">Eslatmalar</string>
+    <string name="upcoming_alarm">Budilnik %1$s da</string>
+    <string name="dismiss_upcoming">Oʻtkazib yuborish</string>
+    <string name="snoozed_title">Budilnik kechiktirildi</string>
+    <string name="snoozed_text">%1$s da jiringlaydi</string>
+    <string name="cancel_snooze">Bekor qilish</string>
+    <string name="missed_alarm">Oʻtkazib yuborilgan budilnik</string>
+    <string name="pause">Pauza</string>
+    <string name="resume">Davom etish</string>
+    <string name="start">Boshlash</string>
+    <string name="timer_running">Vaqt ketmoqda</string>
+    <string name="timer_paused">Pauzada · %1$s</string>
+
+    <!-- Permissions -->
+    <string name="perm_notif_title">Bildirishnomalarga ruxsat bering</string>
+    <string name="perm_exact_title">Aniq vaqtli budilniklarga ruxsat bering</string>
+    <string name="perm_fsi_title">Toʻliq ekranda koʻrsatishga ruxsat bering</string>
+    <string name="perm_text">Aks holda budilnik vaqtida jiringlamasligi mumkin</string>
+    <string name="perm_xiaomi_title">Qulf ekranida koʻrsatishga ruxsat bering</string>
+    <string name="perm_xiaomi_text">Xiaomi: «Qulflangan ekranda koʻrsatish» va «Fonda yangi oynalar ochish» ruxsatlarini yoqing</string>
+    <string name="allow">Ruxsat</string>
+
+    <!-- Clock -->
+    <string name="world_clock">Jahon soatlari</string>
+    <string name="add_city">Shahar qoʻshish</string>
+    <string name="no_cities">Shahar qoʻshilmagan</string>
+    <string name="search_city">Shahar qidirish</string>
+
+    <!-- Timer / stopwatch -->
+    <string name="unit_h">soat</string>
+    <string name="unit_m">daq</string>
+    <string name="unit_s">son</string>
+    <string name="ends_at">%1$s da tugaydi</string>
+    <string name="paused">Pauzada</string>
+    <string name="lap">Aylanish</string>
+    <string name="lap_n">%1$d-aylanish</string>
+    <string name="reset">Tiklash</string>
+
+    <!-- Settings -->
+    <string name="appearance">Koʻrinish</string>
+    <string name="theme">Mavzu</string>
+    <string name="theme_system">Tizim</string>
+    <string name="theme_light">Yorugʻ</string>
+    <string name="theme_dark">Qorongʻi</string>
+    <string name="dynamic_color">Material You ranglari</string>
+    <string name="dynamic_color_desc">Fon rasmi ranglariga moslashadi</string>
+    <string name="time_format">Vaqt formati</string>
+    <string name="format_system">Tizim</string>
+    <string name="format_12">12 soat</string>
+    <string name="format_24">24 soat</string>
+    <string name="alarm_settings">Budilnik</string>
+    <string name="silence_after">Jiringlash davomiyligi</string>
+    <string name="default_snooze">Standart kechiktirish</string>
+    <string name="auto_snooze_max">Avtomatik kechiktirish</string>
+    <string name="auto_snooze_desc">Javob boʻlmasa budilnik oʻzi kechiktiriladi</string>
+    <string name="times_short">%1$d marta</string>
+    <string name="volume_keys">Ovoz tugmalari</string>
+    <string name="volume_keys_desc">Jiringlayotganda ovoz tugmasi bosilsa</string>
+    <string name="volume_none">Hech narsa</string>
+    <string name="alarm_volume">Budilnik ovozi</string>
+    <string name="alarm_volume_desc">Jiringlash vaqtida ovoz balandligi</string>
+    <string name="volume_system">Tizim</string>
+    <string name="percent">%1$d%%</string>
+    <string name="about">Ilova haqida</string>
+    <string name="version">Versiya %1$s</string>
+    <string name="about_title">Yengil va chiroyli budilnik</string>
+    <string name="about_text">Reklamasiz, hajmi kichik, batareyani tejaydi</string>
+</resources>

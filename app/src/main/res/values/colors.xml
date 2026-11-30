@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_bg">#F2F3F8</color>
+    <color name="ring_bg">#0A0B10</color>
+    <color name="launcher_bg">#FF6F6F</color>
+</resources>

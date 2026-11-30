@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budilnik</string>
+    <string name="alarms">Будильник</string>
+    <string name="alarm">Будильник</string>
+    <string name="clock">Часы</string>
+    <string name="timer">Таймер</string>
+    <string name="stopwatch">Секундомер</string>
+    <string name="settings">Настройки</string>
+
+    <string name="no_alarms_subtitle">Добавьте первый будильник</string>
+    <string name="all_alarms_off">Все будильники выключены</string>
+    <string name="next_alarm_in">Следующий через %1$s</string>
+    <string name="rings_in">Прозвенит через %1$s</string>
+    <string name="rings_on">%1$s, прозвенит через %2$s</string>
+    <string name="no_alarms_title">Будильников нет</string>
+    <string name="no_alarms_text">Нажмите +, чтобы добавить будильник, или используйте быстрый будильник выше</string>
+    <string name="quick_alarm">Быстрый будильник</string>
+    <string name="quick_minutes">%1$d мин</string>
+    <string name="quick_hour">1 ч</string>
+    <string name="alarm_deleted">Будильник удалён</string>
+    <string name="undo">Отменить</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_alarm">Удалить будильник</string>
+    <string name="snoozed_until">Отложен · %1$s</string>
+
+    <string name="in_less_than_minute">меньше минуты</string>
+    <string name="in_d_h">%1$d д %2$d ч</string>
+    <string name="in_h_m">%1$d ч %2$d мин</string>
+    <string name="in_h">%1$d ч</string>
+    <string name="in_m">%1$d мин</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="yesterday">Вчера</string>
+    <string name="offset_h">%1$s%2$d ч</string>
+    <string name="offset_h_m">%1$s%2$d ч %3$d мин</string>
+
+    <string name="repeat">Повтор</string>
+    <string name="repeat_once">Один раз</string>
+    <string name="repeat_every_day">Ежедневно</string>
+    <string name="repeat_weekdays">Будни</string>
+    <string name="repeat_weekend">Выходные</string>
+
+    <string name="new_alarm">Новый будильник</string>
+    <string name="edit_alarm">Изменить</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="back">Назад</string>
+    <string name="label_hint">Название (необязательно)</string>
+    <string name="sound">Звук</string>
+    <string name="default_sound">Стандартный звук</string>
+    <string name="system_sounds">Системные звуки</string>
+    <string name="pick_file">Выбрать файл</string>
+    <string name="custom_sound">Свой звук</string>
+    <string name="vibration">Вибрация</string>
+    <string name="crescendo">Плавное нарастание</string>
+    <string name="crescendo_desc">Громкость растёт в течение минуты</string>
+    <string name="snooze">Отложить</string>
+    <string name="off">Выкл.</string>
+    <string name="minutes_short">%1$d мин</string>
+    <string name="hours_short">%1$d ч</string>
+    <string name="mission">Задание</string>
+    <string name="mission_desc">Чтобы выключить будильник, нужно выполнить задание</string>
+    <string name="mission_none">Нет</string>
+    <string name="mission_math">Математика</string>
+    <string name="mission_shake">Встряхнуть</string>
+
+    <string name="stop">Стоп</string>
+    <string name="slide_to_stop">Проведите, чтобы выключить</string>
+    <string name="slide_to_mission">Проведите, чтобы начать задание</string>
+    <string name="snooze_minutes">Отложить на %1$d мин</string>
+    <string name="shake_hint">Встряхните телефон</string>
+    <string name="timer_finished">Таймер завершён</string>
+
+    <string name="ch_alarm">Сигнал</string>
+    <string name="ch_alarm_desc">Звонящие будильники и таймеры</string>
+    <string name="ch_timer">Таймер</string>
+    <string name="ch_status">Напоминания</string>
+    <string name="upcoming_alarm">Будильник в %1$s</string>
+    <string name="dismiss_upcoming">Пропустить</string>
+    <string name="snoozed_title">Будильник отложен</string>
+    <string name="snoozed_text">Прозвенит в %1$s</string>
+    <string name="cancel_snooze">Отменить</string>
+    <string name="missed_alarm">Пропущенный будильник</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="start">Старт</string>
+    <string name="timer_running">Идёт отсчёт</string>
+    <string name="timer_paused">Пауза · %1$s</string>
+
+    <string name="perm_notif_title">Разрешите уведомления</string>
+    <string name="perm_exact_title">Разрешите точные будильники</string>
+    <string name="perm_fsi_title">Разрешите полноэкранные уведомления</string>
+    <string name="perm_text">Иначе будильник может не прозвенеть вовремя</string>
+    <string name="perm_xiaomi_title">Разрешите показ на экране блокировки</string>
+    <string name="perm_xiaomi_text">Xiaomi: включите «Экран блокировки» и «Открывать новые окна в фоновом режиме»</string>
+    <string name="allow">Разрешить</string>
+
+    <string name="world_clock">Мировое время</string>
+    <string name="add_city">Добавить город</string>
+    <string name="no_cities">Города не добавлены</string>
+    <string name="search_city">Поиск города</string>
+
+    <string name="unit_h">ч</string>
+    <string name="unit_m">мин</string>
+    <string name="unit_s">сек</string>
+    <string name="ends_at">Завершится в %1$s</string>
+    <string name="paused">Пауза</string>
+    <string name="lap">Круг</string>
+    <string name="lap_n">Круг %1$d</string>
+    <string name="reset">Сброс</string>
+
+    <string name="appearance">Внешний вид</string>
+    <string name="theme">Тема</string>
+    <string name="theme_system">Система</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="dynamic_color">Цвета Material You</string>
+    <string name="dynamic_color_desc">Подстраиваются под цвета обоев</string>
+    <string name="time_format">Формат времени</string>
+    <string name="format_system">Система</string>
+    <string name="format_12">12 часов</string>
+    <string name="format_24">24 часа</string>
+    <string name="alarm_settings">Будильник</string>
+    <string name="silence_after">Длительность сигнала</string>
+    <string name="default_snooze">Откладывать по умолчанию</string>
+    <string name="auto_snooze_max">Автоотложение</string>
+    <string name="auto_snooze_desc">Если никто не отвечает, будильник откладывается сам</string>
+    <string name="times_short">%1$d×</string>
+    <string name="volume_keys">Кнопки громкости</string>
+    <string name="volume_keys_desc">Действие кнопки громкости во время сигнала</string>
+    <string name="volume_none">Ничего</string>
+    <string name="alarm_volume">Громкость будильника</string>
+    <string name="alarm_volume_desc">Громкость во время сигнала</string>
+    <string name="volume_system">Система</string>
+    <string name="percent">%1$d%%</string>
+    <string name="about">О приложении</string>
+    <string name="version">Версия %1$s</string>
+    <string name="about_title">Лёгкий и красивый будильник</string>
+    <string name="about_text">Без рекламы, маленький размер, бережёт батарею</string>
+</resources>
